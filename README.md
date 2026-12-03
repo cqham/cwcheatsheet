@@ -7,3 +7,5 @@ It is one self-contained HTML page. You download it and open it offline, with no
 You choose which sections to show: pro-signs, punctuation, Q-codes, abbreviations, RST scale, band frequencies, exchange templates for POTA and CWT, and an optional Morse alphabet. Then you print it as one A4 or Letter page, or save it as PDF. The design is high contrast, so it is easy to read outdoors in the sun. It is made for portable operators (POTA, SOTA, contests).
 
 Your settings are saved in the browser. You can export them to a JSON file and import them again.
+
+Open [cwcheat.html](cwcheat.html) in your browser to use it. On GitHub, click "Download raw file" and open the saved file.
