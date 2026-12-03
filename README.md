@@ -11,3 +11,11 @@ Your settings are saved in the browser. You can export them to a JSON file and i
 Open [cwcheat.html](cwcheat.html) in your browser to use it. On GitHub, click "Download raw file" and open the saved file.
 
 Live page: https://cqham.github.io/cwcheatsheet/
+
+## About
+
+This tool was created by [SQ9MJ](https://www.qrz.com/db/SQ9MJ). It was generated with the help of AI (Claude by Anthropic).
+
+## Fonts
+
+The page embeds the fonts Atkinson Hyperlegible Mono and Atkinson Hyperlegible Next, used unmodified. Copyright 2020-2024 The Atkinson Hyperlegible Project Authors ([Mono](https://github.com/googlefonts/atkinson-hyperlegible-next-mono), [Next](https://github.com/googlefonts/atkinson-hyperlegible-next)). They are licensed under the [SIL Open Font License, Version 1.1](https://openfontlicense.org). The full license text is in the header of `cwcheat.html`.
