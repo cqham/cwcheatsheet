@@ -9,3 +9,5 @@ You choose which sections to show: pro-signs, punctuation, Q-codes, abbreviation
 Your settings are saved in the browser. You can export them to a JSON file and import them again.
 
 Open [cwcheat.html](cwcheat.html) in your browser to use it. On GitHub, click "Download raw file" and open the saved file.
+
+Live page: https://cqham.github.io/cwcheatsheet/
